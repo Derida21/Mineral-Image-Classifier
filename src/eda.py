@@ -1,6 +1,7 @@
 import pandas as pd
 import matplotlib.pyplot as plt
 import streamlit as st
+import os
 
 def run():
     st.header("📊 Exploratory Data Analysis")
@@ -10,7 +11,7 @@ def run():
     def load_data(path):
         return pd.read_csv(path)
     
-    df = load_data("deployment/mineral_dataset.csv")
+    df = load_data("src/mineral_dataset.csv")
     st.dataframe(df)
     
     st.subheader('Distribution Class')
