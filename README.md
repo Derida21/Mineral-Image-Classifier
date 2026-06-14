@@ -1,14 +1,14 @@
 ---
-title: Streamlit Template Space
+title: Mineral Image Classifier
 emoji: 🚀
 colorFrom: red
 colorTo: red
 sdk: docker
 app_port: 8501
 tags:
-  - streamlit
+- streamlit
 pinned: false
-short_description: Streamlit template space
+short_description: An AI-powered computer vision app that identifies minerals
 ---
 
 # Welcome to Streamlit!
