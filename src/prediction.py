@@ -7,7 +7,7 @@ import os
 import requests
 import gdown
 import tensorflow as tf
-from keras.models import load_model as keras_load_model
+from tf_keras.models import load_model as keras_load_model
 from PIL import Image
 from io import BytesIO
 

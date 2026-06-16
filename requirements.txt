@@ -1,10 +1,10 @@
-altair
-pandas
 streamlit
-matplotlib
+tensorflow==2.20.0
+tf-keras
+numpy
+Pillow
 requests
 gdown
-tensorflow==2.13.0
-keras==2.13.1
-Pillow
-numpy
+pandas
+matplotlib
+altair
