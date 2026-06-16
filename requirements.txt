@@ -3,3 +3,8 @@ pandas
 streamlit
 matplotlib
 tensorflow
+keras
+gdown
+requests
+numpy
+os
