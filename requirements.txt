@@ -4,7 +4,7 @@ streamlit
 matplotlib
 requests
 gdown
-tensorflow
-keras
+tensorflow==2.18.0
+keras==2.13.1
 Pillow
 numpy
