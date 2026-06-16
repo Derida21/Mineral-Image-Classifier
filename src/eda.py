@@ -9,9 +9,10 @@ def run():
     
     @st.cache_data
     def load_data(path):
-        return os.path.join(pd.read_csv(path))
+        return pd.read_csv(path)
     
-    df = load_data("mineral_dataset.csv")
+    base_dir = os.path.dirname(os.path.abspath(__file__))
+    df = load_data(os.path.join(base_dir, "..", "mineral_dataset.csv"))
     st.dataframe(df)
     
     st.subheader('Distribution Class')
