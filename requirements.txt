@@ -2,9 +2,9 @@ altair
 pandas
 streamlit
 matplotlib
+requests
+gdown
 tensorflow
 keras
-gdown
-requests
+Pillow
 numpy
-os
