@@ -12,7 +12,7 @@ def run():
         return pd.read_csv(path)
     
     base_dir = os.path.dirname(os.path.abspath(__file__))
-    df = load_data(os.path.join(base_dir, "..", "mineral_dataset.csv"))
+    df = load_data(os.path.join(base_dir, "mineral_dataset.csv"))
     st.dataframe(df)
     
     st.subheader('Distribution Class')
