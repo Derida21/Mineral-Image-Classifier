@@ -9,7 +9,7 @@ def run():
     
     @st.cache_data
     def load_data(path):
-        return pd.read_csv(path)
+        return os.path.join(pd.read_csv(path))
     
     df = load_data("mineral_dataset.csv")
     st.dataframe(df)
