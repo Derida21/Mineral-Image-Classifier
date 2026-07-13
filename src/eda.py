@@ -7,12 +7,13 @@ def run():
     st.header("📊 Exploratory Data Analysis")
     st.subheader('Dataset Overview')
     
-    @st.cache_data
+    # @st.cache_data
     def load_data(path):
         return pd.read_csv(path)
     
     base_dir = os.path.dirname(os.path.abspath(__file__))
-    df = load_data(os.path.join(base_dir, "data/mineral_dataset.csv"))
+    # st.write(base_dir)
+    df = load_data(os.path.join(base_dir, "mineral_dataset.csv"))
     st.dataframe(df)
     
     st.subheader('Distribution Class')
