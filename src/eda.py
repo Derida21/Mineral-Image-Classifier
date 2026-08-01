@@ -6,7 +6,7 @@ import os
 def run():
     st.header("📊 Exploratory Data Analysis")
     st.subheader('Dataset Overview')
-    
+
     # @st.cache_data
     def load_data(path):
         return pd.read_csv(path)
