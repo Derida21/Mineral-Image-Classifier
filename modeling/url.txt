@@ -1,0 +1,4 @@
+URL Dataset     = https://www.kaggle.com/datasets/asiedubrempong/minerals-identification-dataset/data?select=minet
+URL HuggingFace = https://huggingface.co/spaces/scoorpion21/Mineral_Image_Classifier
+URL Model       = https://drive.google.com/file/d/1Z7TFvDdr6aPFYYRdsMQEBclQC5fyhe-O/view?usp=drive_link
+ 
